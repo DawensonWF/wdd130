@@ -88,7 +88,7 @@ main {
     text-shadow: 2px 2px 4px #473f4281;
 }
 
-.hero > div {
+.hero article {
     position: absolute;
     top: 38%;
     left: 5%;
@@ -98,7 +98,11 @@ main {
     padding: 18px 22px;
 }
 
-.hero > div img {
+.hero article h2 {
+    margin-top: 0;
+}
+
+.hero article img {
     float: right;
     width: 115px;
     height: auto;
