@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | River Runners Rafting</title>
+    <meta name="description" content="Contact River Runners Rafting to plan your next river adventure.">
+    <meta name="author" content="Dawenson Wilkings Francois">
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+            <img class="rafting-logo" src="images/rafting1.png" alt="River Runners Rafting logo">
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="trips.html">Trips</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contact-page">
+        <section class="contact-heading">
+            <h1>River Runners Rafting Company</h1>
+            <address>
+                1234 Business Park Avenue, Suite 567<br>
+                Moab, Utah 84532<br>
+                <a href="tel:+11234567890">(123) 456-7890</a><br>
+                <a href="mailto:info@riverrunners.com">info@riverrunners.com</a>
+            </address>
+        </section>
+
+        <section class="contact-layout" aria-label="Office location and contact form">
+            <div class="contact-map">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d24953.883755968785!2d-109.59034423775626!3d38.57442505669606!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8747e1e59ab82d8d%3A0xb32b17af1d5c42d!2sMoab%2C%20UT%2084532%2C%20USA!5e0!3m2!1sen!2sgh!4v1716850985116!5m2!1sen!2sgh"
+                    title="Map showing the River Runners office in Moab, Utah"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+            <form class="contact-form" action="#" method="post">
+                <div class="contact-form-row">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" required>
+                </div>
+
+                <div class="contact-form-row">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Your email" autocomplete="email" required>
+                </div>
+
+                <fieldset class="purpose-options">
+                    <legend>Message Purpose</legend>
+                    <label><input type="radio" name="purpose" value="general" checked> General Inquiry</label>
+                    <label><input type="radio" name="purpose" value="reservation"> Reservation Question</label>
+                    <label><input type="radio" name="purpose" value="suggestion"> Website Suggestion</label>
+                </fieldset>
+
+                <div class="contact-message">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Type your message here" required></textarea>
+                </div>
+
+                <label class="newsletter-option" for="newsletter">
+                    <input type="checkbox" id="newsletter" name="newsletter" value="subscribe">
+                    Please subscribe me to the monthly newsletter
+                </label>
+
+                <button type="submit">Get in Touch!</button>
+            </form>
+        </section>
+
+        <section class="team-section">
+            <h2>We Are Here to Serve You</h2>
+            <div class="team-grid">
+                <figure>
+                    <img src="images/employee1.jpg" alt="Emmanuel Smith, senior rafting guide">
+                    <figcaption><strong>Emmanuel Smith</strong><br>Senior Guide</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/employee2.jpg" alt="Daniel Richardson, adventure coordinator">
+                    <figcaption><strong>Daniel Richardson</strong><br>Adventure Coordinator</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/employee3.jpg" alt="Mike Johnson, river safety instructor">
+                    <figcaption><strong>Mike Johnson</strong><br>River Safety Instructor</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 River Runners. Created by Dawenson Wilkings Francois</p>
+        <nav class="sociallinks">
+            <a href="https://facebook.com">
+                <img src="images/logo_facebook.webp" alt="Facebook">
+            </a>
+            <a href="https://twitter.com">
+                <img src="images/twitter2.webp" alt="Twitter">
+            </a>
+            <a href="https://instagram.com">
+                <img src="images/instagram2.webp" alt="Instagram">
+            </a>
+        </nav>
+    </footer>
+</body>
+
+</html>
