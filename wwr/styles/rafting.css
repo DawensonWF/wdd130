@@ -1,7 +1,12 @@
 :root {
     --primary-color: steelblue;
     --secondary-color: #333;
-    --text-color: rgb(116, 168, 134);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 body {
@@ -157,18 +162,18 @@ footer p {
     font-weight: bold;
 }
 
-.sociallinks {
+.socialmedia {
     display: flex;
     justify-content: flex-end;
 }
 
-.sociallinks a {
+.socialmedia a {
     text-decoration: none;
     margin-left: 20px;
     transition: all 0.6s ease-in-out;
 }
 
-.sociallinks img {
+.socialmedia img {
     width: 18px;
     height: 18px;
 }
