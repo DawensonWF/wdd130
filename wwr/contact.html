@@ -55,24 +55,32 @@
 
                 <fieldset class="purpose-options">
                     <legend>Message Purpose</legend>
-                    <label for="general">General Inquiry</label>
-                    <input id="general" type="radio" name="purpose" value="general" checked>
+                    <fieldset class="purpose-options">
+                        <legend>Message Purpose</legend>
+                        <label for="general">
+                            <input id="general" type="radio" name="purpose" value="general" checked>
+                            General Inquiry
+                        </label>
+                        <label for="reservation">
+                            <input id="reservation" type="radio" name="purpose" value="reservation">
+                            Reservation Question
+                        </label>
+                        <label for="suggestion">
+                            <input id="suggestion" type="radio" name="purpose" value="suggestion">
+                            Website Suggestion
+                        </label>
+                    </fieldset>
+                    <div class="contact-message">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Type your message here" required></textarea>
+                    </div>
 
-                    <label><input type="radio" name="purpose" value="reservation"> Reservation Question</label>
-                    <label><input type="radio" name="purpose" value="suggestion"> Website Suggestion</label>
-                </fieldset>
+                    <label class="newsletter-option" for="newsletter">
+                        <input type="checkbox" id="newsletter" name="newsletter" value="subscribe">
+                        Please subscribe me to the monthly newsletter
+                    </label>
 
-                <div class="contact-message">
-                    <label for="message">Message</label>
-                    <textarea id="message" name="message" rows="4" placeholder="Type your message here" required></textarea>
-                </div>
-
-                <label class="newsletter-option" for="newsletter">
-                    <input type="checkbox" id="newsletter" name="newsletter" value="subscribe">
-                    Please subscribe me to the monthly newsletter
-                </label>
-
-                <button type="submit">Get in Touch!</button>
+                    <button type="submit">Get in Touch!</button>
             </form>
         </section>
 
