@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rafting Home | River Runners Rafting</title>
-    <meta name="description" content="About page for River Runners website">
+    <meta name="description" content="Home page for River Runners whitewater rafting trips, river conditions, and newsletter.">
     <meta name="author" content="Dawenson Wilkings Francois">
 
     <link rel="stylesheet" href="styles/rafting.css">
@@ -13,7 +13,6 @@
 
 <body>
     <header>
-
         <img src="images/rafting1.png" alt="Rafting Site Logo">
         <nav>
             <ul>
@@ -23,12 +22,45 @@
                 <li><a href="contact.html">Contact Us</a></li>
             </ul>
         </nav>
-
     </header>
 
     <main>
+        <section class="home-hero">
+            <img src="images/rafting4.jpg" alt="Rafters navigating whitewater rapids through a scenic canyon">
+            <div class="hero-overlay">
+                <h1>Adventure Starts on the River</h1>
+                <p>Guided whitewater rafting trips for families, groups, and thrill seekers.</p>
+                <a href="trips.html" class="cta-button">Explore Our Trips</a>
+            </div>
+        </section>
 
+        <section class="newsletter">
+            <h2>Sign Up for Our Newsletter</h2>
+            <p>Get seasonal river updates, trip deals, and adventure news delivered to your inbox.</p>
+            <form action="#" method="post">
+                <label for="newsletter-name">Name:</label>
+                <input type="text" id="newsletter-name" name="name" placeholder="Your name" required>
 
+                <label for="newsletter-email">Email:</label>
+                <input type="email" id="newsletter-email" name="email" placeholder="you@example.com" required>
+
+                <button type="submit">Subscribe</button>
+            </form>
+        </section>
+
+        <section class="home-features" aria-label="River Highlights">
+            <article class="feature-card">
+                <img src="images/rafting2.jpg" alt="Calm river stretch ideal for beginners and families">
+                <h2>Scenic River Runs</h2>
+                <p>From calm family floats to lively canyon rapids, every trip is led by certified guides who match the route to your group's comfort level.</p>
+            </article>
+
+            <article class="feature-card">
+                <img src="images/rafting3.jpg" alt="Rafting safety gear including helmets and life vests">
+                <h2>Gear &amp; River Safety</h2>
+                <p>We provide Coast Guard-approved personal flotation devices, helmets, paddles, and thorough pre-launch safety briefings before every departure.</p>
+            </article>
+        </section>
     </main>
 
     <footer>
