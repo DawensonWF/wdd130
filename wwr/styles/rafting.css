@@ -1,5 +1,5 @@
 :root {
-    --primary-color: steelblue;
+    --primary-color: #0e0c88;
     --primary-dark: #103862;
     --secondary-color: #333;
     --text-color: #222;
@@ -16,6 +16,13 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+header,
+main,
+footer {
+    width: 1100px;
+    margin: 0 auto;
 }
 
 header {
@@ -41,7 +48,7 @@ nav ul {
 
 nav a {
     text-decoration: none;
-    color: var(--text-color);
+    color: var(--white-color);
 }
 
 .home-hero {
@@ -457,9 +464,6 @@ section h2 {
 
 main {
     flex: 1;
-    max-width: 1100px;
-    width: 100%;
-    margin: 0 auto;
     padding: 2rem 1.25rem 3rem;
 }
 
@@ -594,6 +598,7 @@ footer {
 
 footer p {
     font-weight: bold;
+    color: var(--white-color);
 }
 
 .socialmedia {
@@ -608,6 +613,7 @@ footer p {
 }
 
 .socialmedia img {
-    width: 18px;
-    height: 18px;
+    width: 30px;
+    height: 30px;
+    background-color: var(--white-color);
 }

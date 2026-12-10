@@ -61,5 +61,5 @@
   "chat.useAgentsMdFile": true,
   // limit Intellisense help in the terminal
   "terminal.integrated.initialHint": false,
-  "chat.disableAIFeatures": false
+  "chat.disableAIFeatures": true
 }
